@@ -1,0 +1,108 @@
+---
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="/" class="logo">⚓ Seamas Test Harbour</a>
+      <span class="tagline">Sailing since yesterday</span>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer class="site-footer">Made with salt water and markdown</footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --color-deep: #0b2545;
+    --color-sea: #13315c;
+    --color-wave: #8da9c4;
+    --color-foam: #eef4ed;
+    --color-sand: #f4d58d;
+    --color-coral: #ee6c4d;
+    --font-display: Georgia, "Times New Roman", serif;
+    --font-body: system-ui, sans-serif;
+    --space-s: 0.75rem;
+    --space-m: 1.5rem;
+    --space-l: 3rem;
+    --radius: 1rem;
+    --content-width: 60rem;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--color-deep);
+    background: linear-gradient(180deg, var(--color-foam) 0%, #dce8f0 100%);
+    min-height: 100vh;
+  }
+
+  main {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: var(--space-l) var(--space-m);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    line-height: 1.2;
+  }
+
+  a {
+    color: var(--color-coral);
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  .site-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--space-m);
+    padding: var(--space-s) var(--space-m);
+    background: var(--color-deep);
+    color: var(--color-foam);
+  }
+
+  .logo {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--color-sand);
+    text-decoration: none;
+  }
+
+  .tagline {
+    font-style: italic;
+    color: var(--color-wave);
+  }
+
+  .site-footer {
+    padding: var(--space-m);
+    text-align: center;
+    color: var(--color-foam);
+    background: var(--color-sea);
+  }
+</style>

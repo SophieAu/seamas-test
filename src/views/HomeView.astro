@@ -1,0 +1,98 @@
+---
+import type { z } from 'zod';
+import type { homeSchema } from '../schemas';
+import SiteLayout from './SiteLayout.astro';
+
+type Props = z.infer<typeof homeSchema>;
+
+const { title, heroImage, heroImageAlt, heroText, featuredPost, infoBoxes } = Astro.props;
+---
+
+<SiteLayout title={title}>
+  <section class="hero">
+    <img src={heroImage} alt={heroImageAlt} class="hero-image" />
+    <div class="hero-text">
+      <h1>{title}</h1>
+      <p>{heroText}</p>
+      {featuredPost && (
+        <a href={`/posts/${featuredPost}`} class="featured">
+          Read the featured post →
+        </a>
+      )}
+    </div>
+  </section>
+  <div class="boxes">
+    {infoBoxes.map(box => (
+      <section class="box">
+        <img src={box.img} alt={box.imgAlt} />
+        <p>{box.text}</p>
+      </section>
+    ))}
+  </div>
+</SiteLayout>
+
+<style>
+  .hero {
+    position: relative;
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin-bottom: var(--space-l);
+    box-shadow: 0 1rem 2rem rgb(11 37 69 / 0.3);
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 24rem;
+    object-fit: cover;
+  }
+
+  .hero-text {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: var(--space-m);
+    color: var(--color-foam);
+    background: linear-gradient(0deg, rgb(11 37 69 / 0.9) 0%, transparent 100%);
+  }
+
+  .hero-text h1 {
+    margin: 0;
+    font-size: 3rem;
+  }
+
+  .featured {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    background: var(--color-sand);
+    color: var(--color-deep);
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: var(--space-m);
+  }
+
+  .box {
+    padding: var(--space-m);
+    border-radius: var(--radius);
+    background: white;
+    border-top: 0.4rem solid var(--color-coral);
+    box-shadow: 0 0.4rem 1rem rgb(11 37 69 / 0.15);
+    transform: rotate(-1deg);
+  }
+
+  .box:nth-child(even) {
+    transform: rotate(1deg);
+    border-top-color: var(--color-wave);
+  }
+
+  .box img {
+    width: 100%;
+    height: 10rem;
+    object-fit: cover;
+    border-radius: calc(var(--radius) / 2);
+  }
+</style>

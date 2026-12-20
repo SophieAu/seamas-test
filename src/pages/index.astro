@@ -1,0 +1,10 @@
+---
+import { getEntry } from 'astro:content';
+import HomeView from '../views/HomeView.astro';
+import { homeProps } from '../views/props';
+
+const home = await getEntry('home', 'home');
+if (!home) throw new Error('The home page content is missing.');
+---
+
+<HomeView {...homeProps({ data: home.data })} />

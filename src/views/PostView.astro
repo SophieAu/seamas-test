@@ -1,0 +1,60 @@
+---
+import type { z } from 'zod';
+import type { postSchema } from '../schemas';
+import SiteLayout from './SiteLayout.astro';
+
+type Props = z.infer<typeof postSchema> & { html: string };
+
+const { title, date, author, category, link, html } = Astro.props;
+---
+
+<SiteLayout title={title}>
+  <article class="post">
+    <span class="category">{category}</span>
+    <h1>{title}</h1>
+    <p class="meta">{date.toDateString()} · {author.join(', ')}</p>
+    {link && (
+      <p>
+        <a href={link}>{link}</a>
+      </p>
+    )}
+    <div class="body" set:html={html} />
+  </article>
+</SiteLayout>
+
+<style>
+  .post {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: var(--space-l);
+    border-radius: var(--radius);
+    background: white;
+    box-shadow: 0 1rem 2rem rgb(11 37 69 / 0.15);
+  }
+
+  .post h1 {
+    margin: var(--space-s) 0;
+    font-size: 2.6rem;
+  }
+
+  .category {
+    padding: 0.2rem 0.8rem;
+    border-radius: 999px;
+    background: var(--color-sea);
+    color: var(--color-sand);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .meta {
+    color: var(--color-wave);
+    font-style: italic;
+  }
+
+  .body :global(blockquote) {
+    margin: var(--space-m) 0;
+    padding-left: var(--space-m);
+    border-left: 0.3rem solid var(--color-coral);
+  }
+</style>
