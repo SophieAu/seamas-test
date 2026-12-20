@@ -11,7 +11,7 @@
     "@astrojs/svelte": "^9.1.7",
     "@clerk/astro": "^4.2.1",
     "astro": "^7.5.2",
-    "seamas": "link:../seamas",
+    "seamas": "git+https://github.com/SophieAu/seamas.git",
     "svelte": "^5.62.0",
     "zod": "^4.6.7"
   },
