@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
+    "build": "env -u CLERK_SECRET_KEY astro build",
     "astro": "astro"
   },
   "dependencies": {
