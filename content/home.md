@@ -6,6 +6,8 @@ heroText: |-
   A site for trying out **Seamas**.
 
   And looks like it works!!!!!!
+
+  Best news!
 infoBoxes:
   - img: /images/2026-08-31-dsc08305.jpg
     imgAlt: A small sailing ship
