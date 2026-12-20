@@ -6,6 +6,7 @@ export default defineConfig({
   name: 'Seamas test site',
   mediaDir: 'public/images',
   publicPath: '/images',
+  github: { repo: 'SophieAu/seamas-test-site', branch: 'main' },
   collections: {
     home: {
       kind: 'singleton',

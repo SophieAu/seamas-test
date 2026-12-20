@@ -3,6 +3,7 @@
 
 # build output
 dist/
+.netlify/
 
 # dependencies
 node_modules/

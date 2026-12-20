@@ -22,7 +22,7 @@ importers:
         version: 7.5.2(@netlify/blobs@11.1.15(supports-color@7.2.0))(@typescript-eslint/types@8.76.0)(esbuild@0.28.1)(yaml@2.9.1)
       seamas:
         specifier: git+https://github.com/SophieAu/seamas.git
-        version: https://codeload.github.com/SophieAu/seamas/tar.gz/79a88aad9ea32e430a842cf7a57c19223cee3cdf(astro@7.5.2(@netlify/blobs@11.1.15(supports-color@7.2.0))(@typescript-eslint/types@8.76.0)(esbuild@0.28.1)(yaml@2.9.1))(svelte@5.62.0(@typescript-eslint/types@8.76.0))(zod@4.6.7)
+        version: https://codeload.github.com/SophieAu/seamas/tar.gz/d41eb61ca014bc71c6eb0e7ab9550f3558ad219a(astro@7.5.2(@netlify/blobs@11.1.15(supports-color@7.2.0))(@typescript-eslint/types@8.76.0)(esbuild@0.28.1)(yaml@2.9.1))(svelte@5.62.0(@typescript-eslint/types@8.76.0))(zod@4.6.7)
       svelte:
         specifier: ^5.62.0
         version: 5.62.0(@typescript-eslint/types@8.76.0)
@@ -3268,8 +3268,8 @@ packages:
   scule@1.3.0:
     resolution: {integrity: sha512-6FtHJEvt+pVMIB9IBY+IcCJ6Z5f1iQnytgyfKMhDKgmzYG+TeH/wx1y3l27rshSbLiSanrR9ffZDrEsmjlQF2g==}
 
-  seamas@https://codeload.github.com/SophieAu/seamas/tar.gz/79a88aad9ea32e430a842cf7a57c19223cee3cdf:
-    resolution: {gitHosted: true, integrity: sha512-QPpT30HvgeoTzXW/6PQHdKQYy6VTgQ/KMGHNg/u6ufY1TY1jPkyVeYKDCcEpJZ4MsR7BOvfTTRTu3820AakeIQ==, tarball: https://codeload.github.com/SophieAu/seamas/tar.gz/79a88aad9ea32e430a842cf7a57c19223cee3cdf}
+  seamas@https://codeload.github.com/SophieAu/seamas/tar.gz/d41eb61ca014bc71c6eb0e7ab9550f3558ad219a:
+    resolution: {gitHosted: true, integrity: sha512-OQNyWK7SDc9vuWvsTShozM1jImz4k58RcMTos0uFVqbmYiychshErepcrA7YEdC1u2xBCDPLKhUwFyHx2UxVpA==, tarball: https://codeload.github.com/SophieAu/seamas/tar.gz/d41eb61ca014bc71c6eb0e7ab9550f3558ad219a}
     version: 0.0.0
     peerDependencies:
       astro: ^7.5.2
@@ -7417,7 +7417,7 @@ snapshots:
 
   scule@1.3.0: {}
 
-  seamas@https://codeload.github.com/SophieAu/seamas/tar.gz/79a88aad9ea32e430a842cf7a57c19223cee3cdf(astro@7.5.2(@netlify/blobs@11.1.15(supports-color@7.2.0))(@typescript-eslint/types@8.76.0)(esbuild@0.28.1)(yaml@2.9.1))(svelte@5.62.0(@typescript-eslint/types@8.76.0))(zod@4.6.7):
+  seamas@https://codeload.github.com/SophieAu/seamas/tar.gz/d41eb61ca014bc71c6eb0e7ab9550f3558ad219a(astro@7.5.2(@netlify/blobs@11.1.15(supports-color@7.2.0))(@typescript-eslint/types@8.76.0)(esbuild@0.28.1)(yaml@2.9.1))(svelte@5.62.0(@typescript-eslint/types@8.76.0))(zod@4.6.7):
     dependencies:
       '@clerk/astro': 4.2.1(astro@7.5.2(@netlify/blobs@11.1.15(supports-color@7.2.0))(@typescript-eslint/types@8.76.0)(esbuild@0.28.1)(yaml@2.9.1))
       astro: 7.5.2(@netlify/blobs@11.1.15(supports-color@7.2.0))(@typescript-eslint/types@8.76.0)(esbuild@0.28.1)(yaml@2.9.1)
